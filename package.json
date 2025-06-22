@@ -14,9 +14,11 @@
         "jwt",
         "cors",
         "dotenv",
-        "backend"
+        "backend",
+        "SQI College of ICT",
+        "SCICT"
     ],
-    "author": "Oluwafemi",
+    "author": "Oluwafemi Oyeniran",
     "license": "MIT",
     "dependencies": {
         "fs-extra": "^11.2.0"
