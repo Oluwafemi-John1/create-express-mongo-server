@@ -1,0 +1,24 @@
+{
+    "name": "cem-cheatcode",
+    "version": "1.0.1",
+    "description": "Scaffold a full Express + MongoDB backend with JWT, CORS, BodyParser, etc.",
+    "main": "index.js",
+    "bin": {
+        "cem-cheatcode": "index.js"
+    },
+    "keywords": [
+        "express",
+        "mongodb",
+        "mongoose",
+        "starter",
+        "jwt",
+        "cors",
+        "dotenv",
+        "backend"
+    ],
+    "author": "Oluwafemi",
+    "license": "MIT",
+    "dependencies": {
+        "fs-extra": "^11.2.0"
+    }
+}
